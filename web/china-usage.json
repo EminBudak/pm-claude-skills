@@ -1,63 +1,11 @@
 {
- "updated": "2026-12-15T03:50:14.165Z",
+ "updated": "2026-12-28T17:56:48.936Z",
  "window_days": 90,
  "note": "Counts only. npmmirror, Gitee and ModelScope are reachable in mainland China; npmjs.org is included for scale. Mirror downloads include bots and CI.",
- "mirror_share_30d_percent": 1.1,
+ "mirror_share_30d_percent": 1,
  "sources": {
   "npmmirror": {
    "daily": [
-    {
-     "day": "2026-09-16",
-     "downloads": 40
-    },
-    {
-     "day": "2026-09-17",
-     "downloads": 16
-    },
-    {
-     "day": "2026-09-18",
-     "downloads": 1
-    },
-    {
-     "day": "2026-09-19",
-     "downloads": 4
-    },
-    {
-     "day": "2026-09-20",
-     "downloads": 1
-    },
-    {
-     "day": "2026-09-21",
-     "downloads": 2
-    },
-    {
-     "day": "2026-09-22",
-     "downloads": 16
-    },
-    {
-     "day": "2026-09-23",
-     "downloads": 42
-    },
-    {
-     "day": "2026-09-24",
-     "downloads": 15
-    },
-    {
-     "day": "2026-09-25",
-     "downloads": 23
-    },
-    {
-     "day": "2026-09-26",
-     "downloads": 15
-    },
-    {
-     "day": "2026-09-27",
-     "downloads": 22
-    },
-    {
-     "day": "2026-09-28",
-     "downloads": 48
-    },
     {
      "day": "2026-09-29",
      "downloads": 53
@@ -337,66 +285,66 @@
     {
      "day": "2026-12-14",
      "downloads": 6
+    },
+    {
+     "day": "2026-12-15",
+     "downloads": 5
+    },
+    {
+     "day": "2026-12-16",
+     "downloads": 85
+    },
+    {
+     "day": "2026-12-17",
+     "downloads": 36
+    },
+    {
+     "day": "2026-12-18",
+     "downloads": 6
+    },
+    {
+     "day": "2026-12-19",
+     "downloads": 2
+    },
+    {
+     "day": "2026-12-20",
+     "downloads": 71
+    },
+    {
+     "day": "2026-12-21",
+     "downloads": 5
+    },
+    {
+     "day": "2026-12-22",
+     "downloads": 6
+    },
+    {
+     "day": "2026-12-23",
+     "downloads": 25
+    },
+    {
+     "day": "2026-12-24",
+     "downloads": 1
+    },
+    {
+     "day": "2026-12-25",
+     "downloads": 3
+    },
+    {
+     "day": "2026-12-26",
+     "downloads": 21
+    },
+    {
+     "day": "2026-12-27",
+     "downloads": 9
     }
    ],
-   "last7": 64,
-   "last30": 334,
-   "last90": 1120
+   "last7": 70,
+   "last30": 507,
+   "last90": 1150
   },
   "npm": {
    "daily": [
-    {
-     "day": "2026-09-16",
-     "downloads": 478
-    },
-    {
-     "day": "2026-09-17",
-     "downloads": 316
-    },
-    {
-     "day": "2026-09-18",
-     "downloads": 1295
-    },
-    {
-     "day": "2026-09-19",
-     "downloads": 446
-    },
-    {
-     "day": "2026-09-20",
-     "downloads": 535
-    },
-    {
-     "day": "2026-09-21",
-     "downloads": 757
-    },
-    {
-     "day": "2026-09-22",
-     "downloads": 907
-    },
-    {
-     "day": "2026-09-23",
-     "downloads": 485
-    },
-    {
-     "day": "2026-09-24",
-     "downloads": 595
-    },
-    {
-     "day": "2026-09-25",
-     "downloads": 524
-    },
-    {
-     "day": "2026-09-26",
-     "downloads": 666
-    },
-    {
-     "day": "2026-09-27",
-     "downloads": 390
-    },
-    {
-     "day": "2026-09-28",
-     "downloads": 645
-    },
     {
      "day": "2026-09-29",
      "downloads": 700
@@ -703,23 +651,74 @@
     },
     {
      "day": "2026-12-14",
-     "downloads": 0
+     "downloads": 1135
+    },
+    {
+     "day": "2026-12-15",
+     "downloads": 767
+    },
+    {
+     "day": "2026-12-16",
+     "downloads": 673
+    },
+    {
+     "day": "2026-12-17",
+     "downloads": 4094
+    },
+    {
+     "day": "2026-12-18",
+     "downloads": 2321
+    },
+    {
+     "day": "2026-12-19",
+     "downloads": 1331
+    },
+    {
+     "day": "2026-12-20",
+     "downloads": 1796
+    },
+    {
+     "day": "2026-12-21",
+     "downloads": 1626
+    },
+    {
+     "day": "2026-12-22",
+     "downloads": 824
+    },
+    {
+     "day": "2026-12-23",
+     "downloads": 1897
+    },
+    {
+     "day": "2026-12-24",
+     "downloads": 1769
+    },
+    {
+     "day": "2026-12-25",
+     "downloads": 1423
+    },
+    {
+     "day": "2026-12-26",
+     "downloads": 2338
+    },
+    {
+     "day": "2026-12-27",
+     "downloads": 2323
     }
    ],
-   "last7": 12119,
-   "last30": 29802,
-   "last90": 54739
+   "last7": 12200,
+   "last30": 48583,
+   "last90": 71017
   },
   "gitee": {
    "stars": 3,
    "forks": 0,
    "watchers": 1,
-   "pushed_at": "2026-12-15T03:19:01+08:00",
-   "clones30": 29
+   "pushed_at": "2026-12-29T01:43:02+08:00"
   },
   "modelscope": {
-   "dataset_downloads": 23,
-   "model_downloads": 8
+   "dataset_downloads": 31,
+   "model_downloads": 14
   }
  },
  "history": [
@@ -770,6 +769,14 @@
    "gitee_stars": 3,
    "ms_dataset": 23,
    "ms_model": 8
+  },
+  {
+   "date": "2026-12-28",
+   "npmmirror_30d": 507,
+   "npm_30d": 48583,
+   "gitee_stars": 3,
+   "ms_dataset": 31,
+   "ms_model": 14
   }
  ],
  "errors": []
